@@ -27971,7 +27971,21 @@ head.appendChild(link);
 <ul>
 <li>where there is <em>disparity</em>/<em>imbalance</em>…
 <ul>
-<li><strong>resource-rich</strong> organisations may try to control <strong>resource-poor</strong> partner organisations</li>
+<li><strong>resource-rich</strong> groups may <span style="color:cadetblue;">control</span> <strong>resource-poor</strong> partners</li>
+</ul></li>
+<li>where organisations have different ideologies/<span style="color:darkred;">frames</span>…
+<ul>
+<li>weakening <span style="color:cadetblue;">focus</span> of <span style="color:darkred;">campaigns</span></li>
+<li>possibility of tainting <span style="color:cadetblue;">reputation</span> through coalitions</li>
+</ul></li>
+<li>where one or multiple organisations have limited resources…
+<ul>
+<li>human, material <span style="color:cadetblue;">resources diverted to coordinate</span> with others</li>
+</ul></li>
+<li>coalitional decisions can change organisations internally…
+<ul>
+<li>senses of <span style="color:darkred;">collective identity</span> may shift</li>
+<li>may cause <span style="color:darkred;">factionalisation</span> within a movement organisation</li>
 </ul></li>
 </ul>
 <!-- ## longevity and success -->
@@ -28033,59 +28047,59 @@ head.appendChild(link);
 <div class="column" style="width:48%;">
 <p>Coalition important for this movement’s success <!-- likert --></p>
 <div class="cell">
-<div class="sourceCode cell-code hidden" id="cb8" data-startfrom="815" data-source-offset="-44"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 814;"><span id="cb8-815"><a></a>m_coalition_importantCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
-<span id="cb8-816"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_coalition_important&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
-<span id="cb8-817"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
-<span id="cb8-818"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
-<span id="cb8-819"><a></a></span>
-<span id="cb8-820"><a></a>plot_m_coalition_important <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
-<span id="cb8-821"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
-<span id="cb8-822"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
-<span id="cb8-823"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
-<span id="cb8-824"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
-<span id="cb8-825"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
-<span id="cb8-826"><a></a>    })<span class="op">,</span></span>
-<span id="cb8-827"><a></a>    </span>
-<span id="cb8-828"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_coalition_importantCounts<span class="op">,</span> {</span>
-<span id="cb8-829"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_coalition_important&quot;</span><span class="op">,</span></span>
-<span id="cb8-830"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb8-831"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
-<span id="cb8-832"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb8-833"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
-<span id="cb8-834"><a></a>    })</span>
-<span id="cb8-835"><a></a>  ]<span class="op">,</span></span>
-<span id="cb8-836"><a></a></span>
-<span id="cb8-837"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
-<span id="cb8-838"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb8-839"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
-<span id="cb8-840"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
-<span id="cb8-841"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
-<span id="cb8-842"><a></a>  }<span class="op">,</span></span>
-<span id="cb8-843"><a></a></span>
-<span id="cb8-844"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
-<span id="cb8-845"><a></a>    <span class="dt">domain</span><span class="op">:</span> likertOrder<span class="op">,</span></span>
-<span id="cb8-846"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
-<span id="cb8-847"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="op">-</span><span class="dv">55</span></span>
-<span id="cb8-848"><a></a>  }<span class="op">,</span></span>
-<span id="cb8-849"><a></a></span>
-<span id="cb8-850"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
-<span id="cb8-851"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb8-852"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
-<span id="cb8-853"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
-<span id="cb8-854"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb8-855"><a></a>  }<span class="op">,</span></span>
-<span id="cb8-856"><a></a></span>
-<span id="cb8-857"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
-<span id="cb8-858"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb8-859"><a></a>  }<span class="op">,</span></span>
-<span id="cb8-860"><a></a></span>
-<span id="cb8-861"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">140</span><span class="op">,</span></span>
-<span id="cb8-862"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
-<span id="cb8-863"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
-<span id="cb8-864"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
-<span id="cb8-865"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
-<span id="cb8-866"><a></a>  }</span>
-<span id="cb8-867"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code hidden" id="cb8" data-startfrom="823" data-source-offset="-44"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 822;"><span id="cb8-823"><a></a>m_coalition_importantCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
+<span id="cb8-824"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_coalition_important&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
+<span id="cb8-825"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
+<span id="cb8-826"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
+<span id="cb8-827"><a></a></span>
+<span id="cb8-828"><a></a>plot_m_coalition_important <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb8-829"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb8-830"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
+<span id="cb8-831"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
+<span id="cb8-832"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
+<span id="cb8-833"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
+<span id="cb8-834"><a></a>    })<span class="op">,</span></span>
+<span id="cb8-835"><a></a>    </span>
+<span id="cb8-836"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_coalition_importantCounts<span class="op">,</span> {</span>
+<span id="cb8-837"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_coalition_important&quot;</span><span class="op">,</span></span>
+<span id="cb8-838"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb8-839"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
+<span id="cb8-840"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb8-841"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
+<span id="cb8-842"><a></a>    })</span>
+<span id="cb8-843"><a></a>  ]<span class="op">,</span></span>
+<span id="cb8-844"><a></a></span>
+<span id="cb8-845"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
+<span id="cb8-846"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb8-847"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
+<span id="cb8-848"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb8-849"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
+<span id="cb8-850"><a></a>  }<span class="op">,</span></span>
+<span id="cb8-851"><a></a></span>
+<span id="cb8-852"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
+<span id="cb8-853"><a></a>    <span class="dt">domain</span><span class="op">:</span> likertOrder<span class="op">,</span></span>
+<span id="cb8-854"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
+<span id="cb8-855"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="op">-</span><span class="dv">55</span></span>
+<span id="cb8-856"><a></a>  }<span class="op">,</span></span>
+<span id="cb8-857"><a></a></span>
+<span id="cb8-858"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
+<span id="cb8-859"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb8-860"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
+<span id="cb8-861"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
+<span id="cb8-862"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb8-863"><a></a>  }<span class="op">,</span></span>
+<span id="cb8-864"><a></a></span>
+<span id="cb8-865"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
+<span id="cb8-866"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb8-867"><a></a>  }<span class="op">,</span></span>
+<span id="cb8-868"><a></a></span>
+<span id="cb8-869"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">140</span><span class="op">,</span></span>
+<span id="cb8-870"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
+<span id="cb8-871"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
+<span id="cb8-872"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
+<span id="cb8-873"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
+<span id="cb8-874"><a></a>  }</span>
+<span id="cb8-875"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-display">
 <div>
 <div id="ojs-cell-8-1" data-nodetype="declaration">
@@ -28108,59 +28122,59 @@ head.appendChild(link);
 </div><div class="column" style="width:48%;">
 <p>Movement has participated in ‘umbrella coalitions’ <!-- ynm --></p>
 <div class="cell">
-<div class="sourceCode cell-code hidden" id="cb9" data-startfrom="885" data-source-offset="-44"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 884;"><span id="cb9-885"><a></a>m_umbrella_coalitionsCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
-<span id="cb9-886"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_umbrella_coalitions&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
-<span id="cb9-887"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
-<span id="cb9-888"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
-<span id="cb9-889"><a></a></span>
-<span id="cb9-890"><a></a>plot_m_umbrella_coalitions <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
-<span id="cb9-891"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
-<span id="cb9-892"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
-<span id="cb9-893"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
-<span id="cb9-894"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
-<span id="cb9-895"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
-<span id="cb9-896"><a></a>    })<span class="op">,</span></span>
-<span id="cb9-897"><a></a>    </span>
-<span id="cb9-898"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_umbrella_coalitionsCounts<span class="op">,</span> {</span>
-<span id="cb9-899"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_umbrella_coalitions&quot;</span><span class="op">,</span></span>
-<span id="cb9-900"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb9-901"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
-<span id="cb9-902"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb9-903"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
-<span id="cb9-904"><a></a>    })</span>
-<span id="cb9-905"><a></a>  ]<span class="op">,</span></span>
-<span id="cb9-906"><a></a></span>
-<span id="cb9-907"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
-<span id="cb9-908"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb9-909"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
-<span id="cb9-910"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
-<span id="cb9-911"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
-<span id="cb9-912"><a></a>  }<span class="op">,</span></span>
-<span id="cb9-913"><a></a></span>
-<span id="cb9-914"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
-<span id="cb9-915"><a></a>    <span class="dt">domain</span><span class="op">:</span> ynmOrder<span class="op">,</span></span>
-<span id="cb9-916"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
-<span id="cb9-917"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="dv">0</span></span>
-<span id="cb9-918"><a></a>  }<span class="op">,</span></span>
-<span id="cb9-919"><a></a></span>
-<span id="cb9-920"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
-<span id="cb9-921"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb9-922"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
-<span id="cb9-923"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
-<span id="cb9-924"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb9-925"><a></a>  }<span class="op">,</span></span>
-<span id="cb9-926"><a></a></span>
-<span id="cb9-927"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
-<span id="cb9-928"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb9-929"><a></a>  }<span class="op">,</span></span>
-<span id="cb9-930"><a></a></span>
-<span id="cb9-931"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">130</span><span class="op">,</span></span>
-<span id="cb9-932"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
-<span id="cb9-933"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
-<span id="cb9-934"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
-<span id="cb9-935"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
-<span id="cb9-936"><a></a>  }</span>
-<span id="cb9-937"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code hidden" id="cb9" data-startfrom="893" data-source-offset="-44"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 892;"><span id="cb9-893"><a></a>m_umbrella_coalitionsCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
+<span id="cb9-894"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_umbrella_coalitions&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
+<span id="cb9-895"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
+<span id="cb9-896"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
+<span id="cb9-897"><a></a></span>
+<span id="cb9-898"><a></a>plot_m_umbrella_coalitions <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb9-899"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb9-900"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
+<span id="cb9-901"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
+<span id="cb9-902"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
+<span id="cb9-903"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
+<span id="cb9-904"><a></a>    })<span class="op">,</span></span>
+<span id="cb9-905"><a></a>    </span>
+<span id="cb9-906"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_umbrella_coalitionsCounts<span class="op">,</span> {</span>
+<span id="cb9-907"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_umbrella_coalitions&quot;</span><span class="op">,</span></span>
+<span id="cb9-908"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb9-909"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
+<span id="cb9-910"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb9-911"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
+<span id="cb9-912"><a></a>    })</span>
+<span id="cb9-913"><a></a>  ]<span class="op">,</span></span>
+<span id="cb9-914"><a></a></span>
+<span id="cb9-915"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
+<span id="cb9-916"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb9-917"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
+<span id="cb9-918"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb9-919"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
+<span id="cb9-920"><a></a>  }<span class="op">,</span></span>
+<span id="cb9-921"><a></a></span>
+<span id="cb9-922"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
+<span id="cb9-923"><a></a>    <span class="dt">domain</span><span class="op">:</span> ynmOrder<span class="op">,</span></span>
+<span id="cb9-924"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
+<span id="cb9-925"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="dv">0</span></span>
+<span id="cb9-926"><a></a>  }<span class="op">,</span></span>
+<span id="cb9-927"><a></a></span>
+<span id="cb9-928"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
+<span id="cb9-929"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb9-930"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
+<span id="cb9-931"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
+<span id="cb9-932"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb9-933"><a></a>  }<span class="op">,</span></span>
+<span id="cb9-934"><a></a></span>
+<span id="cb9-935"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
+<span id="cb9-936"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb9-937"><a></a>  }<span class="op">,</span></span>
+<span id="cb9-938"><a></a></span>
+<span id="cb9-939"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">130</span><span class="op">,</span></span>
+<span id="cb9-940"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
+<span id="cb9-941"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
+<span id="cb9-942"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
+<span id="cb9-943"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
+<span id="cb9-944"><a></a>  }</span>
+<span id="cb9-945"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-display">
 <div>
 <div id="ojs-cell-9-1" data-nodetype="declaration">
@@ -28184,59 +28198,59 @@ head.appendChild(link);
 <div class="column" style="width:48%;">
 <p>coalition partners seen as temporary allies <!-- ynm --></p>
 <div class="cell">
-<div class="sourceCode cell-code hidden" id="cb10" data-startfrom="955" data-source-offset="-43"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 954;"><span id="cb10-955"><a></a>m_coalition_partnersCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
-<span id="cb10-956"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_coalition_partners&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
-<span id="cb10-957"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
-<span id="cb10-958"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
-<span id="cb10-959"><a></a></span>
-<span id="cb10-960"><a></a>plot_m_coalition_partners <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
-<span id="cb10-961"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
-<span id="cb10-962"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
-<span id="cb10-963"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
-<span id="cb10-964"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
-<span id="cb10-965"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
-<span id="cb10-966"><a></a>    })<span class="op">,</span></span>
-<span id="cb10-967"><a></a>    </span>
-<span id="cb10-968"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_coalition_partnersCounts<span class="op">,</span> {</span>
-<span id="cb10-969"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_coalition_partners&quot;</span><span class="op">,</span></span>
-<span id="cb10-970"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb10-971"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
-<span id="cb10-972"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb10-973"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
-<span id="cb10-974"><a></a>    })</span>
-<span id="cb10-975"><a></a>  ]<span class="op">,</span></span>
-<span id="cb10-976"><a></a></span>
-<span id="cb10-977"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
-<span id="cb10-978"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb10-979"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
-<span id="cb10-980"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
-<span id="cb10-981"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
-<span id="cb10-982"><a></a>  }<span class="op">,</span></span>
-<span id="cb10-983"><a></a></span>
-<span id="cb10-984"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
-<span id="cb10-985"><a></a>    <span class="dt">domain</span><span class="op">:</span> ynmOrder<span class="op">,</span></span>
-<span id="cb10-986"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
-<span id="cb10-987"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="dv">0</span></span>
-<span id="cb10-988"><a></a>  }<span class="op">,</span></span>
-<span id="cb10-989"><a></a></span>
-<span id="cb10-990"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
-<span id="cb10-991"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb10-992"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
-<span id="cb10-993"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
-<span id="cb10-994"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb10-995"><a></a>  }<span class="op">,</span></span>
-<span id="cb10-996"><a></a></span>
-<span id="cb10-997"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
-<span id="cb10-998"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb10-999"><a></a>  }<span class="op">,</span></span>
-<span id="cb10-1000"><a></a></span>
-<span id="cb10-1001"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">130</span><span class="op">,</span></span>
-<span id="cb10-1002"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
-<span id="cb10-1003"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
-<span id="cb10-1004"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
-<span id="cb10-1005"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
-<span id="cb10-1006"><a></a>  }</span>
-<span id="cb10-1007"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code hidden" id="cb10" data-startfrom="963" data-source-offset="-43"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 962;"><span id="cb10-963"><a></a>m_coalition_partnersCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
+<span id="cb10-964"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_coalition_partners&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
+<span id="cb10-965"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
+<span id="cb10-966"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
+<span id="cb10-967"><a></a></span>
+<span id="cb10-968"><a></a>plot_m_coalition_partners <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb10-969"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb10-970"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
+<span id="cb10-971"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
+<span id="cb10-972"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
+<span id="cb10-973"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
+<span id="cb10-974"><a></a>    })<span class="op">,</span></span>
+<span id="cb10-975"><a></a>    </span>
+<span id="cb10-976"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_coalition_partnersCounts<span class="op">,</span> {</span>
+<span id="cb10-977"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_coalition_partners&quot;</span><span class="op">,</span></span>
+<span id="cb10-978"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb10-979"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
+<span id="cb10-980"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb10-981"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
+<span id="cb10-982"><a></a>    })</span>
+<span id="cb10-983"><a></a>  ]<span class="op">,</span></span>
+<span id="cb10-984"><a></a></span>
+<span id="cb10-985"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
+<span id="cb10-986"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb10-987"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
+<span id="cb10-988"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb10-989"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
+<span id="cb10-990"><a></a>  }<span class="op">,</span></span>
+<span id="cb10-991"><a></a></span>
+<span id="cb10-992"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
+<span id="cb10-993"><a></a>    <span class="dt">domain</span><span class="op">:</span> ynmOrder<span class="op">,</span></span>
+<span id="cb10-994"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
+<span id="cb10-995"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="dv">0</span></span>
+<span id="cb10-996"><a></a>  }<span class="op">,</span></span>
+<span id="cb10-997"><a></a></span>
+<span id="cb10-998"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
+<span id="cb10-999"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb10-1000"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
+<span id="cb10-1001"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
+<span id="cb10-1002"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb10-1003"><a></a>  }<span class="op">,</span></span>
+<span id="cb10-1004"><a></a></span>
+<span id="cb10-1005"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
+<span id="cb10-1006"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb10-1007"><a></a>  }<span class="op">,</span></span>
+<span id="cb10-1008"><a></a></span>
+<span id="cb10-1009"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">130</span><span class="op">,</span></span>
+<span id="cb10-1010"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
+<span id="cb10-1011"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
+<span id="cb10-1012"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
+<span id="cb10-1013"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
+<span id="cb10-1014"><a></a>  }</span>
+<span id="cb10-1015"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-display">
 <div>
 <div id="ojs-cell-10-1" data-nodetype="declaration">
@@ -28259,59 +28273,59 @@ head.appendChild(link);
 </div><div class="column" style="width:48%;">
 <p>movement’s coalitions are primarily local <!-- likert --></p>
 <div class="cell">
-<div class="sourceCode cell-code hidden" id="cb11" data-startfrom="1025" data-source-offset="-40"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 1024;"><span id="cb11-1025"><a></a>m_coalition_localCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
-<span id="cb11-1026"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_coalition_local&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
-<span id="cb11-1027"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
-<span id="cb11-1028"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
-<span id="cb11-1029"><a></a></span>
-<span id="cb11-1030"><a></a>plot_m_coalition_local <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
-<span id="cb11-1031"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
-<span id="cb11-1032"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
-<span id="cb11-1033"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
-<span id="cb11-1034"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
-<span id="cb11-1035"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
-<span id="cb11-1036"><a></a>    })<span class="op">,</span></span>
-<span id="cb11-1037"><a></a>    </span>
-<span id="cb11-1038"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_coalition_localCounts<span class="op">,</span> {</span>
-<span id="cb11-1039"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_coalition_local&quot;</span><span class="op">,</span></span>
-<span id="cb11-1040"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb11-1041"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
-<span id="cb11-1042"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb11-1043"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
-<span id="cb11-1044"><a></a>    })</span>
-<span id="cb11-1045"><a></a>  ]<span class="op">,</span></span>
-<span id="cb11-1046"><a></a></span>
-<span id="cb11-1047"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
-<span id="cb11-1048"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb11-1049"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
-<span id="cb11-1050"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
-<span id="cb11-1051"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
-<span id="cb11-1052"><a></a>  }<span class="op">,</span></span>
-<span id="cb11-1053"><a></a></span>
-<span id="cb11-1054"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
-<span id="cb11-1055"><a></a>    <span class="dt">domain</span><span class="op">:</span> likertOrder<span class="op">,</span></span>
-<span id="cb11-1056"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
-<span id="cb11-1057"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="op">-</span><span class="dv">55</span></span>
-<span id="cb11-1058"><a></a>  }<span class="op">,</span></span>
-<span id="cb11-1059"><a></a></span>
-<span id="cb11-1060"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
-<span id="cb11-1061"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb11-1062"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
-<span id="cb11-1063"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
-<span id="cb11-1064"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb11-1065"><a></a>  }<span class="op">,</span></span>
-<span id="cb11-1066"><a></a></span>
-<span id="cb11-1067"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
-<span id="cb11-1068"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb11-1069"><a></a>  }<span class="op">,</span></span>
-<span id="cb11-1070"><a></a></span>
-<span id="cb11-1071"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">140</span><span class="op">,</span></span>
-<span id="cb11-1072"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
-<span id="cb11-1073"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
-<span id="cb11-1074"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
-<span id="cb11-1075"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
-<span id="cb11-1076"><a></a>  }</span>
-<span id="cb11-1077"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code hidden" id="cb11" data-startfrom="1033" data-source-offset="-40"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 1032;"><span id="cb11-1033"><a></a>m_coalition_localCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
+<span id="cb11-1034"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_coalition_local&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
+<span id="cb11-1035"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
+<span id="cb11-1036"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
+<span id="cb11-1037"><a></a></span>
+<span id="cb11-1038"><a></a>plot_m_coalition_local <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb11-1039"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb11-1040"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
+<span id="cb11-1041"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
+<span id="cb11-1042"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
+<span id="cb11-1043"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
+<span id="cb11-1044"><a></a>    })<span class="op">,</span></span>
+<span id="cb11-1045"><a></a>    </span>
+<span id="cb11-1046"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_coalition_localCounts<span class="op">,</span> {</span>
+<span id="cb11-1047"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_coalition_local&quot;</span><span class="op">,</span></span>
+<span id="cb11-1048"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb11-1049"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
+<span id="cb11-1050"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb11-1051"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
+<span id="cb11-1052"><a></a>    })</span>
+<span id="cb11-1053"><a></a>  ]<span class="op">,</span></span>
+<span id="cb11-1054"><a></a></span>
+<span id="cb11-1055"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
+<span id="cb11-1056"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb11-1057"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
+<span id="cb11-1058"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb11-1059"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
+<span id="cb11-1060"><a></a>  }<span class="op">,</span></span>
+<span id="cb11-1061"><a></a></span>
+<span id="cb11-1062"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
+<span id="cb11-1063"><a></a>    <span class="dt">domain</span><span class="op">:</span> likertOrder<span class="op">,</span></span>
+<span id="cb11-1064"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
+<span id="cb11-1065"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="op">-</span><span class="dv">55</span></span>
+<span id="cb11-1066"><a></a>  }<span class="op">,</span></span>
+<span id="cb11-1067"><a></a></span>
+<span id="cb11-1068"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
+<span id="cb11-1069"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb11-1070"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
+<span id="cb11-1071"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
+<span id="cb11-1072"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb11-1073"><a></a>  }<span class="op">,</span></span>
+<span id="cb11-1074"><a></a></span>
+<span id="cb11-1075"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
+<span id="cb11-1076"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb11-1077"><a></a>  }<span class="op">,</span></span>
+<span id="cb11-1078"><a></a></span>
+<span id="cb11-1079"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">140</span><span class="op">,</span></span>
+<span id="cb11-1080"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
+<span id="cb11-1081"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
+<span id="cb11-1082"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
+<span id="cb11-1083"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
+<span id="cb11-1084"><a></a>  }</span>
+<span id="cb11-1085"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-display">
 <div>
 <div id="ojs-cell-11-1" data-nodetype="declaration">
@@ -28333,59 +28347,59 @@ head.appendChild(link);
 <h2>Movement responses - coalition efficacy</h2>
 <p>coalition actions tend to be more effective <!-- ynm --></p>
 <div class="cell">
-<div class="sourceCode cell-code hidden" id="cb12" data-startfrom="1092" data-source-offset="-51"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 1091;"><span id="cb12-1092"><a></a>m_coalition_action_effectiveCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
-<span id="cb12-1093"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_coalition_action_effective&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
-<span id="cb12-1094"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
-<span id="cb12-1095"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
-<span id="cb12-1096"><a></a></span>
-<span id="cb12-1097"><a></a>plot_m_coalition_action_effective <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
-<span id="cb12-1098"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
-<span id="cb12-1099"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
-<span id="cb12-1100"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
-<span id="cb12-1101"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
-<span id="cb12-1102"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
-<span id="cb12-1103"><a></a>    })<span class="op">,</span></span>
-<span id="cb12-1104"><a></a>    </span>
-<span id="cb12-1105"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_coalition_action_effectiveCounts<span class="op">,</span> {</span>
-<span id="cb12-1106"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_coalition_action_effective&quot;</span><span class="op">,</span></span>
-<span id="cb12-1107"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb12-1108"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
-<span id="cb12-1109"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb12-1110"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
-<span id="cb12-1111"><a></a>    })</span>
-<span id="cb12-1112"><a></a>  ]<span class="op">,</span></span>
-<span id="cb12-1113"><a></a></span>
-<span id="cb12-1114"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
-<span id="cb12-1115"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb12-1116"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
-<span id="cb12-1117"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
-<span id="cb12-1118"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
-<span id="cb12-1119"><a></a>  }<span class="op">,</span></span>
-<span id="cb12-1120"><a></a></span>
-<span id="cb12-1121"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
-<span id="cb12-1122"><a></a>    <span class="dt">domain</span><span class="op">:</span> ynmOrder<span class="op">,</span></span>
-<span id="cb12-1123"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
-<span id="cb12-1124"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="dv">0</span></span>
-<span id="cb12-1125"><a></a>  }<span class="op">,</span></span>
-<span id="cb12-1126"><a></a></span>
-<span id="cb12-1127"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
-<span id="cb12-1128"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb12-1129"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
-<span id="cb12-1130"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
-<span id="cb12-1131"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb12-1132"><a></a>  }<span class="op">,</span></span>
-<span id="cb12-1133"><a></a></span>
-<span id="cb12-1134"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
-<span id="cb12-1135"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb12-1136"><a></a>  }<span class="op">,</span></span>
-<span id="cb12-1137"><a></a></span>
-<span id="cb12-1138"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">130</span><span class="op">,</span></span>
-<span id="cb12-1139"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
-<span id="cb12-1140"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
-<span id="cb12-1141"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
-<span id="cb12-1142"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
-<span id="cb12-1143"><a></a>  }</span>
-<span id="cb12-1144"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code hidden" id="cb12" data-startfrom="1100" data-source-offset="-51"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 1099;"><span id="cb12-1100"><a></a>m_coalition_action_effectiveCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
+<span id="cb12-1101"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_coalition_action_effective&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
+<span id="cb12-1102"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
+<span id="cb12-1103"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
+<span id="cb12-1104"><a></a></span>
+<span id="cb12-1105"><a></a>plot_m_coalition_action_effective <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb12-1106"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb12-1107"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
+<span id="cb12-1108"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
+<span id="cb12-1109"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
+<span id="cb12-1110"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
+<span id="cb12-1111"><a></a>    })<span class="op">,</span></span>
+<span id="cb12-1112"><a></a>    </span>
+<span id="cb12-1113"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_coalition_action_effectiveCounts<span class="op">,</span> {</span>
+<span id="cb12-1114"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_coalition_action_effective&quot;</span><span class="op">,</span></span>
+<span id="cb12-1115"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb12-1116"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
+<span id="cb12-1117"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb12-1118"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
+<span id="cb12-1119"><a></a>    })</span>
+<span id="cb12-1120"><a></a>  ]<span class="op">,</span></span>
+<span id="cb12-1121"><a></a></span>
+<span id="cb12-1122"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
+<span id="cb12-1123"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb12-1124"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
+<span id="cb12-1125"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb12-1126"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
+<span id="cb12-1127"><a></a>  }<span class="op">,</span></span>
+<span id="cb12-1128"><a></a></span>
+<span id="cb12-1129"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
+<span id="cb12-1130"><a></a>    <span class="dt">domain</span><span class="op">:</span> ynmOrder<span class="op">,</span></span>
+<span id="cb12-1131"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
+<span id="cb12-1132"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="dv">0</span></span>
+<span id="cb12-1133"><a></a>  }<span class="op">,</span></span>
+<span id="cb12-1134"><a></a></span>
+<span id="cb12-1135"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
+<span id="cb12-1136"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb12-1137"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
+<span id="cb12-1138"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
+<span id="cb12-1139"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb12-1140"><a></a>  }<span class="op">,</span></span>
+<span id="cb12-1141"><a></a></span>
+<span id="cb12-1142"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
+<span id="cb12-1143"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb12-1144"><a></a>  }<span class="op">,</span></span>
+<span id="cb12-1145"><a></a></span>
+<span id="cb12-1146"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">130</span><span class="op">,</span></span>
+<span id="cb12-1147"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
+<span id="cb12-1148"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
+<span id="cb12-1149"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
+<span id="cb12-1150"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
+<span id="cb12-1151"><a></a>  }</span>
+<span id="cb12-1152"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-display">
 <div>
 <div id="ojs-cell-12-1" data-nodetype="declaration">
@@ -28406,59 +28420,59 @@ head.appendChild(link);
 <h2>Movement responses - party allies</h2>
 <p>Movement has political party allies <!-- ynm --></p>
 <div class="cell">
-<div class="sourceCode cell-code hidden" id="cb13" data-startfrom="1156" data-source-offset="-37"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 1155;"><span id="cb13-1156"><a></a>m_party_alliesCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
-<span id="cb13-1157"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_party_allies&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
-<span id="cb13-1158"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
-<span id="cb13-1159"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
-<span id="cb13-1160"><a></a></span>
-<span id="cb13-1161"><a></a>plot_m_party_allies <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
-<span id="cb13-1162"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
-<span id="cb13-1163"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
-<span id="cb13-1164"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
-<span id="cb13-1165"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
-<span id="cb13-1166"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
-<span id="cb13-1167"><a></a>    })<span class="op">,</span></span>
-<span id="cb13-1168"><a></a>    </span>
-<span id="cb13-1169"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_party_alliesCounts<span class="op">,</span> {</span>
-<span id="cb13-1170"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_party_allies&quot;</span><span class="op">,</span></span>
-<span id="cb13-1171"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb13-1172"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
-<span id="cb13-1173"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
-<span id="cb13-1174"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
-<span id="cb13-1175"><a></a>    })</span>
-<span id="cb13-1176"><a></a>  ]<span class="op">,</span></span>
-<span id="cb13-1177"><a></a></span>
-<span id="cb13-1178"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
-<span id="cb13-1179"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb13-1180"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
-<span id="cb13-1181"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
-<span id="cb13-1182"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
-<span id="cb13-1183"><a></a>  }<span class="op">,</span></span>
-<span id="cb13-1184"><a></a></span>
-<span id="cb13-1185"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
-<span id="cb13-1186"><a></a>    <span class="dt">domain</span><span class="op">:</span> ynmOrder<span class="op">,</span></span>
-<span id="cb13-1187"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
-<span id="cb13-1188"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="dv">0</span></span>
-<span id="cb13-1189"><a></a>  }<span class="op">,</span></span>
-<span id="cb13-1190"><a></a></span>
-<span id="cb13-1191"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
-<span id="cb13-1192"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
-<span id="cb13-1193"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
-<span id="cb13-1194"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
-<span id="cb13-1195"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb13-1196"><a></a>  }<span class="op">,</span></span>
-<span id="cb13-1197"><a></a></span>
-<span id="cb13-1198"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
-<span id="cb13-1199"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb13-1200"><a></a>  }<span class="op">,</span></span>
-<span id="cb13-1201"><a></a></span>
-<span id="cb13-1202"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">130</span><span class="op">,</span></span>
-<span id="cb13-1203"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
-<span id="cb13-1204"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
-<span id="cb13-1205"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
-<span id="cb13-1206"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
-<span id="cb13-1207"><a></a>  }</span>
-<span id="cb13-1208"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code hidden" id="cb13" data-startfrom="1164" data-source-offset="-37"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 1163;"><span id="cb13-1164"><a></a>m_party_alliesCounts <span class="op">=</span> aq<span class="op">.</span><span class="fu">from</span>(surveyResults)</span>
+<span id="cb13-1165"><a></a>  <span class="op">.</span><span class="fu">groupby</span>(<span class="st">&quot;m_party_allies&quot;</span><span class="op">,</span> <span class="st">&quot;movement&quot;</span>)</span>
+<span id="cb13-1166"><a></a>  <span class="op">.</span><span class="fu">count</span>()</span>
+<span id="cb13-1167"><a></a>  <span class="op">.</span><span class="fu">objects</span>()<span class="op">;</span></span>
+<span id="cb13-1168"><a></a></span>
+<span id="cb13-1169"><a></a>plot_m_party_allies <span class="op">=</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb13-1170"><a></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb13-1171"><a></a>    Plot<span class="op">.</span><span class="fu">frame</span>({</span>
+<span id="cb13-1172"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;#f7f7f7&quot;</span><span class="op">,</span></span>
+<span id="cb13-1173"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;black&quot;</span><span class="op">,</span></span>
+<span id="cb13-1174"><a></a>      <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">1</span></span>
+<span id="cb13-1175"><a></a>    })<span class="op">,</span></span>
+<span id="cb13-1176"><a></a>    </span>
+<span id="cb13-1177"><a></a>    Plot<span class="op">.</span><span class="fu">barY</span>(m_party_alliesCounts<span class="op">,</span> {</span>
+<span id="cb13-1178"><a></a>      <span class="dt">fx</span><span class="op">:</span> <span class="st">&quot;m_party_allies&quot;</span><span class="op">,</span></span>
+<span id="cb13-1179"><a></a>      <span class="dt">x</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb13-1180"><a></a>      <span class="dt">y</span><span class="op">:</span> <span class="st">&quot;count&quot;</span><span class="op">,</span></span>
+<span id="cb13-1181"><a></a>      <span class="dt">fill</span><span class="op">:</span> <span class="st">&quot;movement&quot;</span><span class="op">,</span></span>
+<span id="cb13-1182"><a></a>      <span class="dt">stroke</span><span class="op">:</span> <span class="st">&quot;white&quot;</span></span>
+<span id="cb13-1183"><a></a>    })</span>
+<span id="cb13-1184"><a></a>  ]<span class="op">,</span></span>
+<span id="cb13-1185"><a></a></span>
+<span id="cb13-1186"><a></a>  <span class="dt">color</span><span class="op">:</span> {</span>
+<span id="cb13-1187"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb13-1188"><a></a>    <span class="dt">range</span><span class="op">:</span> movementColors<span class="op">,</span></span>
+<span id="cb13-1189"><a></a>    <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb13-1190"><a></a>    <span class="dt">style</span><span class="op">:</span> { <span class="dt">fontSize</span><span class="op">:</span> <span class="st">&quot;20px&quot;</span> }</span>
+<span id="cb13-1191"><a></a>  }<span class="op">,</span></span>
+<span id="cb13-1192"><a></a></span>
+<span id="cb13-1193"><a></a>  <span class="dt">fx</span><span class="op">:</span> {</span>
+<span id="cb13-1194"><a></a>    <span class="dt">domain</span><span class="op">:</span> ynmOrder<span class="op">,</span></span>
+<span id="cb13-1195"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span><span class="op">,</span></span>
+<span id="cb13-1196"><a></a>    <span class="dt">tickRotate</span><span class="op">:</span> <span class="dv">0</span></span>
+<span id="cb13-1197"><a></a>  }<span class="op">,</span></span>
+<span id="cb13-1198"><a></a></span>
+<span id="cb13-1199"><a></a>  <span class="dt">x</span><span class="op">:</span> {</span>
+<span id="cb13-1200"><a></a>    <span class="dt">domain</span><span class="op">:</span> movementOrder<span class="op">,</span></span>
+<span id="cb13-1201"><a></a>    <span class="dt">axis</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="co">// clears the entire x-axis (ticks and labels)</span></span>
+<span id="cb13-1202"><a></a>    <span class="co">// tickFormat: () =&gt; &quot;&quot;,</span></span>
+<span id="cb13-1203"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb13-1204"><a></a>  }<span class="op">,</span></span>
+<span id="cb13-1205"><a></a></span>
+<span id="cb13-1206"><a></a>  <span class="dt">y</span><span class="op">:</span> {</span>
+<span id="cb13-1207"><a></a>    <span class="dt">label</span><span class="op">:</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb13-1208"><a></a>  }<span class="op">,</span></span>
+<span id="cb13-1209"><a></a></span>
+<span id="cb13-1210"><a></a>  <span class="dt">marginBottom</span><span class="op">:</span> <span class="dv">130</span><span class="op">,</span></span>
+<span id="cb13-1211"><a></a>  <span class="dt">style</span><span class="op">:</span> {</span>
+<span id="cb13-1212"><a></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">900</span><span class="op">,</span></span>
+<span id="cb13-1213"><a></a>    <span class="dt">height</span><span class="op">:</span> <span class="dv">500</span><span class="op">,</span></span>
+<span id="cb13-1214"><a></a>    <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">20</span></span>
+<span id="cb13-1215"><a></a>  }</span>
+<span id="cb13-1216"><a></a>})<span class="op">;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-display">
 <div>
 <div id="ojs-cell-13-1" data-nodetype="declaration">
@@ -28589,8 +28603,8 @@ head.appendChild(link);
 <div id="tabset-1-1">
 <div class="cell">
 <div class="cell-output-display">
-<div class="girafe html-widget html-fill-item" id="htmlwidget-02e1d932301da0c14264" style="width:960px;height:480px;"></div>
-<script type="application/json" data-for="htmlwidget-02e1d932301da0c14264">{"x":{"html":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='svg_3921f1ef108ee019' viewBox='0 0 720 396'>\n <defs id='svg_3921f1ef108ee019_defs'>\n  <clipPath id='svg_3921f1ef108ee019_c1'>\n   <rect x='0' y='0' width='720' height='396'/>\n  <\/clipPath>\n  <clipPath id='svg_3921f1ef108ee019_c2'>\n   <rect x='45.08' y='46.27' width='512.47' height='314.18'/>\n  <\/clipPath>\n <\/defs>\n <g id='svg_3921f1ef108ee019_rootg' class='ggiraph-svg-rootg'>\n  <g clip-path='url(#svg_3921f1ef108ee019_c1)'>\n   <rect x='0' y='0' width='720' height='396' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>\n   <rect x='-0' y='0' width='720' height='396' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n  <\/g>\n  <g clip-path='url(#svg_3921f1ef108ee019_c2)'>\n   <polyline points='45.08,311.16 557.55,311.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,241.16 557.55,241.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,171.16 557.55,171.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,101.15 557.55,101.15' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='50.16,360.44 50.16,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='64.93,360.44 64.93,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='94.48,360.44 94.48,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='124.03,360.44 124.03,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='153.58,360.44 153.58,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='183.12,360.44 183.12,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='212.67,360.44 212.67,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='242.22,360.44 242.22,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='271.77,360.44 271.77,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='301.32,360.44 301.32,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='330.87,360.44 330.87,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='360.41,360.44 360.41,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='389.96,360.44 389.96,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='419.51,360.44 419.51,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='449.06,360.44 449.06,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='478.61,360.44 478.61,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='508.16,360.44 508.16,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='537.70,360.44 537.70,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='552.48,360.44 552.48,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,346.16 557.55,346.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,276.16 557.55,276.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,206.16 557.55,206.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,136.15 557.55,136.15' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,66.15 557.55,66.15' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='79.70,360.44 79.70,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='109.25,360.44 109.25,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='138.80,360.44 138.80,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='168.35,360.44 168.35,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='197.90,360.44 197.90,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='227.45,360.44 227.45,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='256.99,360.44 256.99,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='286.54,360.44 286.54,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='316.09,360.44 316.09,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='345.64,360.44 345.64,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='375.19,360.44 375.19,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='404.74,360.44 404.74,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='434.28,360.44 434.28,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='463.83,360.44 463.83,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='493.38,360.44 493.38,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='522.93,360.44 522.93,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <rect id='svg_3921f1ef108ee019_e1' x='68.38' y='85.75' width='6.89' height='260.41' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2000: 93 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e2' x='76.26' y='60.55' width='6.89' height='285.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2000: 102 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e3' x='84.14' y='278.96' width='6.89' height='67.2' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2000: 24 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e4' x='97.93' y='155.75' width='6.89' height='190.41' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2001: 68 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e5' x='105.81' y='152.95' width='6.89' height='193.21' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2001: 69 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e6' x='113.68' y='320.96' width='6.89' height='25.2' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2001: 9 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e7' x='127.47' y='80.15' width='6.89' height='266.01' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2002: 95 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e8' x='135.35' y='197.76' width='6.89' height='148.41' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2002: 53 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e9' x='143.23' y='276.16' width='6.89' height='70' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2002: 25 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e10' x='157.02' y='105.35' width='6.89' height='240.81' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2003: 86 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e11' x='164.9' y='234.16' width='6.89' height='112.01' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2003: 40 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e12' x='172.78' y='287.36' width='6.89' height='58.8' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2003: 21 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e13' x='186.57' y='239.76' width='6.89' height='106.41' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2004: 38 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e14' x='194.45' y='259.36' width='6.89' height='86.8' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2004: 31 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e15' x='202.33' y='312.56' width='6.89' height='33.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2004: 12 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e16' x='216.12' y='208.96' width='6.89' height='137.21' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2005: 49 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e17' x='224' y='200.56' width='6.89' height='145.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2005: 52 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e18' x='231.88' y='323.76' width='6.89' height='22.4' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2005: 8 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e19' x='245.67' y='220.16' width='6.89' height='126.01' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2006: 45 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e20' x='253.55' y='119.35' width='6.89' height='226.81' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2006: 81 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e21' x='261.43' y='306.96' width='6.89' height='39.2' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2006: 14 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e22' x='275.22' y='166.95' width='6.89' height='179.21' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2007: 64 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e23' x='283.1' y='158.55' width='6.89' height='187.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2007: 67 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e24' x='290.97' y='256.56' width='6.89' height='89.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2007: 32 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e25' x='304.76' y='206.16' width='6.89' height='140.01' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2008: 50 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e26' x='312.64' y='144.55' width='6.89' height='201.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2008: 72 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e27' x='320.52' y='318.16' width='6.89' height='28' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2008: 10 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e28' x='334.31' y='214.56' width='6.89' height='131.61' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2009: 47 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e29' x='342.19' y='169.76' width='6.89' height='176.41' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2009: 63 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e30' x='350.07' y='312.56' width='6.89' height='33.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2009: 12 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e31' x='363.86' y='206.16' width='6.89' height='140.01' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2010: 50 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e32' x='371.74' y='270.56' width='6.89' height='75.6' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2010: 27 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e33' x='379.62' y='298.56' width='6.89' height='47.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2010: 17 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e34' x='393.41' y='203.36' width='6.89' height='142.81' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2011: 51 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e35' x='401.29' y='194.96' width='6.89' height='151.21' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2011: 54 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e36' x='409.17' y='309.76' width='6.89' height='36.4' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2011: 13 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e37' x='422.96' y='180.96' width='6.89' height='165.21' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2012: 59 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e38' x='430.84' y='211.76' width='6.89' height='134.41' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2012: 48 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e39' x='438.72' y='315.36' width='6.89' height='30.8' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2012: 11 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e40' x='452.51' y='203.36' width='6.89' height='142.81' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2013: 51 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e41' x='460.39' y='144.55' width='6.89' height='201.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2013: 72 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e42' x='468.27' y='323.76' width='6.89' height='22.4' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2013: 8 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e43' x='482.05' y='239.76' width='6.89' height='106.41' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2014: 38 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e44' x='489.93' y='206.16' width='6.89' height='140.01' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2014: 50 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e45' x='497.81' y='326.56' width='6.89' height='19.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2014: 7 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_3921f1ef108ee019_e46' x='511.6' y='186.56' width='6.89' height='159.61' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2015: 57 events' data-id='Left party'/>\n   <rect id='svg_3921f1ef108ee019_e47' x='519.48' y='180.96' width='6.89' height='165.21' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2015: 59 events' data-id='Right party'/>\n   <rect id='svg_3921f1ef108ee019_e48' x='527.36' y='309.76' width='6.89' height='36.4' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2015: 13 events' data-id='Unknown/unclear party'/>\n  <\/g>\n  <g clip-path='url(#svg_3921f1ef108ee019_c1)'>\n   <text x='33.47' y='349.89' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>0<\/text>\n   <text x='27.69' y='279.89' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>25<\/text>\n   <text x='27.69' y='209.89' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>50<\/text>\n   <text x='27.69' y='139.88' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>75<\/text>\n   <text x='21.91' y='69.88' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>100<\/text>\n   <text transform='translate(68.63,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2000<\/text>\n   <text transform='translate(98.17,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2001<\/text>\n   <text transform='translate(127.72,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2002<\/text>\n   <text transform='translate(157.27,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2003<\/text>\n   <text transform='translate(186.82,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2004<\/text>\n   <text transform='translate(216.37,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2005<\/text>\n   <text transform='translate(245.92,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2006<\/text>\n   <text transform='translate(275.46,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2007<\/text>\n   <text transform='translate(305.01,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2008<\/text>\n   <text transform='translate(334.56,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2009<\/text>\n   <text transform='translate(364.11,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2010<\/text>\n   <text transform='translate(393.66,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2011<\/text>\n   <text transform='translate(423.21,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2012<\/text>\n   <text transform='translate(452.75,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2013<\/text>\n   <text transform='translate(482.30,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2014<\/text>\n   <text transform='translate(511.85,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2015<\/text>\n   <text transform='translate(15.80,263.34) rotate(-90.00)' font-size='9.75pt' font-family='Helvetica'>No. of protest events<\/text>\n   <text x='576.98' y='178.86' font-size='9.75pt' font-family='Helvetica'>Party actor involved<\/text>\n   <rect x='577.82' y='187.61' width='15.6' height='15.6' fill='#F8766D' fill-opacity='1' stroke='none'/>\n   <rect x='577.82' y='204.89' width='15.6' height='15.6' fill='#00BA38' fill-opacity='1' stroke='none'/>\n   <rect x='577.82' y='222.17' width='15.6' height='15.6' fill='#619CFF' fill-opacity='1' stroke='none'/>\n   <text x='600.73' y='199.14' font-size='7.8pt' font-family='Helvetica'>Left party<\/text>\n   <text x='600.73' y='216.42' font-size='7.8pt' font-family='Helvetica'>Right party<\/text>\n   <text x='600.73' y='233.7' font-size='7.8pt' font-family='Helvetica'>Unknown/unclear party<\/text>\n   <text x='45.08' y='36.92' font-size='9.75pt' font-family='Helvetica'>30 European countries, 2000-2015 (PolDem)<\/text>\n   <text x='45.08' y='17.66' font-size='11.7pt' font-family='Helvetica'>Protest events with party involvement, by orientation<\/text>\n  <\/g>\n <\/g>\n<\/svg>","js":null,"uid":"svg_3921f1ef108ee019","ratio":1.818181818181818,"settings":{"tooltip":{"css":".tooltip_SVGID_ { background-color:white;padding:4px;border-radius:3px; ; position:absolute;pointer-events:none;z-index:999;}","placement":"doc","opacity":0.9,"offx":10,"offy":10,"use_cursor_pos":true,"use_fill":false,"use_stroke":false,"delay_over":200,"delay_out":500},"hover":{"css":".hover_data_SVGID_ { stroke:black;stroke-width:1.5px; }","reactive":true,"nearest_distance":null},"hover_inv":{"css":".hover_inv_SVGID_ { opacity:0.3; }"},"hover_key":{"css":".hover_key_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_key_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_key_SVGID_ { fill:orange;stroke:black; }\nline.hover_key_SVGID_, polyline.hover_key_SVGID_ { fill:none;stroke:orange; }\nrect.hover_key_SVGID_, polygon.hover_key_SVGID_, path.hover_key_SVGID_ { fill:orange;stroke:none; }\nimage.hover_key_SVGID_ { stroke:orange; }","reactive":true},"hover_theme":{"css":".hover_theme_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_theme_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_theme_SVGID_ { fill:orange;stroke:black; }\nline.hover_theme_SVGID_, polyline.hover_theme_SVGID_ { fill:none;stroke:orange; }\nrect.hover_theme_SVGID_, polygon.hover_theme_SVGID_, path.hover_theme_SVGID_ { fill:orange;stroke:none; }\nimage.hover_theme_SVGID_ { stroke:orange; }","reactive":true},"select":{"css":".select_data_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_data_SVGID_ { stroke:none;fill:red; }\ncircle.select_data_SVGID_ { fill:red;stroke:black; }\nline.select_data_SVGID_, polyline.select_data_SVGID_ { fill:none;stroke:red; }\nrect.select_data_SVGID_, polygon.select_data_SVGID_, path.select_data_SVGID_ { fill:red;stroke:none; }\nimage.select_data_SVGID_ { stroke:red; }","type":"multiple","only_shiny":true,"selected":[]},"select_inv":{"css":""},"select_key":{"css":".select_key_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_key_SVGID_ { stroke:none;fill:red; }\ncircle.select_key_SVGID_ { fill:red;stroke:black; }\nline.select_key_SVGID_, polyline.select_key_SVGID_ { fill:none;stroke:red; }\nrect.select_key_SVGID_, polygon.select_key_SVGID_, path.select_key_SVGID_ { fill:red;stroke:none; }\nimage.select_key_SVGID_ { stroke:red; }","type":"single","only_shiny":true,"selected":[]},"select_theme":{"css":".select_theme_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_theme_SVGID_ { stroke:none;fill:red; }\ncircle.select_theme_SVGID_ { fill:red;stroke:black; }\nline.select_theme_SVGID_, polyline.select_theme_SVGID_ { fill:none;stroke:red; }\nrect.select_theme_SVGID_, polygon.select_theme_SVGID_, path.select_theme_SVGID_ { fill:red;stroke:none; }\nimage.select_theme_SVGID_ { stroke:red; }","type":"single","only_shiny":true,"selected":[]},"zoom":{"min":1,"max":1,"duration":300,"default_on":false},"toolbar":{"position":"topright","pngname":"diagram","tooltips":null,"fixed":false,"hidden":[],"delay_over":200,"delay_out":500},"sizing":{"rescale":true,"width":1}}},"evals":[],"jsHooks":[]}</script>
+<div class="girafe html-widget html-fill-item" id="htmlwidget-bbac4942c9af9c17d777" style="width:960px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-bbac4942c9af9c17d777">{"x":{"html":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='svg_159bd14a7cb9acd2' viewBox='0 0 720 396'>\n <defs id='svg_159bd14a7cb9acd2_defs'>\n  <clipPath id='svg_159bd14a7cb9acd2_c1'>\n   <rect x='0' y='0' width='720' height='396'/>\n  <\/clipPath>\n  <clipPath id='svg_159bd14a7cb9acd2_c2'>\n   <rect x='45.08' y='46.27' width='512.47' height='314.18'/>\n  <\/clipPath>\n <\/defs>\n <g id='svg_159bd14a7cb9acd2_rootg' class='ggiraph-svg-rootg'>\n  <g clip-path='url(#svg_159bd14a7cb9acd2_c1)'>\n   <rect x='0' y='0' width='720' height='396' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>\n   <rect x='-0' y='0' width='720' height='396' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n  <\/g>\n  <g clip-path='url(#svg_159bd14a7cb9acd2_c2)'>\n   <polyline points='45.08,311.16 557.55,311.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,241.16 557.55,241.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,171.16 557.55,171.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,101.15 557.55,101.15' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='50.16,360.44 50.16,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='64.93,360.44 64.93,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='94.48,360.44 94.48,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='124.03,360.44 124.03,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='153.58,360.44 153.58,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='183.12,360.44 183.12,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='212.67,360.44 212.67,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='242.22,360.44 242.22,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='271.77,360.44 271.77,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='301.32,360.44 301.32,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='330.87,360.44 330.87,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='360.41,360.44 360.41,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='389.96,360.44 389.96,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='419.51,360.44 419.51,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='449.06,360.44 449.06,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='478.61,360.44 478.61,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='508.16,360.44 508.16,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='537.70,360.44 537.70,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='552.48,360.44 552.48,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.63' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,346.16 557.55,346.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,276.16 557.55,276.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,206.16 557.55,206.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,136.15 557.55,136.15' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='45.08,66.15 557.55,66.15' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='79.70,360.44 79.70,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='109.25,360.44 109.25,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='138.80,360.44 138.80,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='168.35,360.44 168.35,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='197.90,360.44 197.90,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='227.45,360.44 227.45,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='256.99,360.44 256.99,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='286.54,360.44 286.54,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='316.09,360.44 316.09,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='345.64,360.44 345.64,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='375.19,360.44 375.19,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='404.74,360.44 404.74,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='434.28,360.44 434.28,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='463.83,360.44 463.83,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='493.38,360.44 493.38,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='522.93,360.44 522.93,46.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.26' stroke-linejoin='round' stroke-linecap='butt'/>\n   <rect id='svg_159bd14a7cb9acd2_e1' x='68.38' y='85.75' width='6.89' height='260.41' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2000: 93 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e2' x='76.26' y='60.55' width='6.89' height='285.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2000: 102 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e3' x='84.14' y='278.96' width='6.89' height='67.2' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2000: 24 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e4' x='97.93' y='155.75' width='6.89' height='190.41' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2001: 68 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e5' x='105.81' y='152.95' width='6.89' height='193.21' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2001: 69 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e6' x='113.68' y='320.96' width='6.89' height='25.2' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2001: 9 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e7' x='127.47' y='80.15' width='6.89' height='266.01' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2002: 95 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e8' x='135.35' y='197.76' width='6.89' height='148.41' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2002: 53 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e9' x='143.23' y='276.16' width='6.89' height='70' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2002: 25 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e10' x='157.02' y='105.35' width='6.89' height='240.81' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2003: 86 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e11' x='164.9' y='234.16' width='6.89' height='112.01' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2003: 40 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e12' x='172.78' y='287.36' width='6.89' height='58.8' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2003: 21 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e13' x='186.57' y='239.76' width='6.89' height='106.41' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2004: 38 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e14' x='194.45' y='259.36' width='6.89' height='86.8' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2004: 31 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e15' x='202.33' y='312.56' width='6.89' height='33.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2004: 12 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e16' x='216.12' y='208.96' width='6.89' height='137.21' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2005: 49 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e17' x='224' y='200.56' width='6.89' height='145.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2005: 52 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e18' x='231.88' y='323.76' width='6.89' height='22.4' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2005: 8 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e19' x='245.67' y='220.16' width='6.89' height='126.01' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2006: 45 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e20' x='253.55' y='119.35' width='6.89' height='226.81' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2006: 81 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e21' x='261.43' y='306.96' width='6.89' height='39.2' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2006: 14 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e22' x='275.22' y='166.95' width='6.89' height='179.21' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2007: 64 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e23' x='283.1' y='158.55' width='6.89' height='187.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2007: 67 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e24' x='290.97' y='256.56' width='6.89' height='89.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2007: 32 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e25' x='304.76' y='206.16' width='6.89' height='140.01' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2008: 50 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e26' x='312.64' y='144.55' width='6.89' height='201.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2008: 72 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e27' x='320.52' y='318.16' width='6.89' height='28' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2008: 10 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e28' x='334.31' y='214.56' width='6.89' height='131.61' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2009: 47 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e29' x='342.19' y='169.76' width='6.89' height='176.41' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2009: 63 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e30' x='350.07' y='312.56' width='6.89' height='33.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2009: 12 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e31' x='363.86' y='206.16' width='6.89' height='140.01' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2010: 50 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e32' x='371.74' y='270.56' width='6.89' height='75.6' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2010: 27 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e33' x='379.62' y='298.56' width='6.89' height='47.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2010: 17 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e34' x='393.41' y='203.36' width='6.89' height='142.81' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2011: 51 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e35' x='401.29' y='194.96' width='6.89' height='151.21' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2011: 54 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e36' x='409.17' y='309.76' width='6.89' height='36.4' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2011: 13 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e37' x='422.96' y='180.96' width='6.89' height='165.21' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2012: 59 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e38' x='430.84' y='211.76' width='6.89' height='134.41' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2012: 48 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e39' x='438.72' y='315.36' width='6.89' height='30.8' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2012: 11 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e40' x='452.51' y='203.36' width='6.89' height='142.81' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2013: 51 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e41' x='460.39' y='144.55' width='6.89' height='201.61' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2013: 72 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e42' x='468.27' y='323.76' width='6.89' height='22.4' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2013: 8 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e43' x='482.05' y='239.76' width='6.89' height='106.41' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2014: 38 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e44' x='489.93' y='206.16' width='6.89' height='140.01' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2014: 50 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e45' x='497.81' y='326.56' width='6.89' height='19.6' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2014: 7 events' data-id='Unknown/unclear party'/>\n   <rect id='svg_159bd14a7cb9acd2_e46' x='511.6' y='186.56' width='6.89' height='159.61' fill='#F8766D' fill-opacity='1' stroke='none' title='Left party, 2015: 57 events' data-id='Left party'/>\n   <rect id='svg_159bd14a7cb9acd2_e47' x='519.48' y='180.96' width='6.89' height='165.21' fill='#00BA38' fill-opacity='1' stroke='none' title='Right party, 2015: 59 events' data-id='Right party'/>\n   <rect id='svg_159bd14a7cb9acd2_e48' x='527.36' y='309.76' width='6.89' height='36.4' fill='#619CFF' fill-opacity='1' stroke='none' title='Unknown/unclear party, 2015: 13 events' data-id='Unknown/unclear party'/>\n  <\/g>\n  <g clip-path='url(#svg_159bd14a7cb9acd2_c1)'>\n   <text x='33.47' y='349.89' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>0<\/text>\n   <text x='27.69' y='279.89' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>25<\/text>\n   <text x='27.69' y='209.89' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>50<\/text>\n   <text x='27.69' y='139.88' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>75<\/text>\n   <text x='21.91' y='69.88' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>100<\/text>\n   <text transform='translate(68.63,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2000<\/text>\n   <text transform='translate(98.17,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2001<\/text>\n   <text transform='translate(127.72,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2002<\/text>\n   <text transform='translate(157.27,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2003<\/text>\n   <text transform='translate(186.82,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2004<\/text>\n   <text transform='translate(216.37,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2005<\/text>\n   <text transform='translate(245.92,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2006<\/text>\n   <text transform='translate(275.46,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2007<\/text>\n   <text transform='translate(305.01,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2008<\/text>\n   <text transform='translate(334.56,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2009<\/text>\n   <text transform='translate(364.11,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2010<\/text>\n   <text transform='translate(393.66,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2011<\/text>\n   <text transform='translate(423.21,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2012<\/text>\n   <text transform='translate(452.75,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2013<\/text>\n   <text transform='translate(482.30,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2014<\/text>\n   <text transform='translate(511.85,387.90) rotate(-45.00)' font-size='7.8pt' font-family='Helvetica' fill='#4D4D4D' fill-opacity='1'>2015<\/text>\n   <text transform='translate(15.80,263.34) rotate(-90.00)' font-size='9.75pt' font-family='Helvetica'>No. of protest events<\/text>\n   <text x='576.98' y='178.86' font-size='9.75pt' font-family='Helvetica'>Party actor involved<\/text>\n   <rect x='577.82' y='187.61' width='15.6' height='15.6' fill='#F8766D' fill-opacity='1' stroke='none'/>\n   <rect x='577.82' y='204.89' width='15.6' height='15.6' fill='#00BA38' fill-opacity='1' stroke='none'/>\n   <rect x='577.82' y='222.17' width='15.6' height='15.6' fill='#619CFF' fill-opacity='1' stroke='none'/>\n   <text x='600.73' y='199.14' font-size='7.8pt' font-family='Helvetica'>Left party<\/text>\n   <text x='600.73' y='216.42' font-size='7.8pt' font-family='Helvetica'>Right party<\/text>\n   <text x='600.73' y='233.7' font-size='7.8pt' font-family='Helvetica'>Unknown/unclear party<\/text>\n   <text x='45.08' y='36.92' font-size='9.75pt' font-family='Helvetica'>30 European countries, 2000-2015 (PolDem)<\/text>\n   <text x='45.08' y='17.66' font-size='11.7pt' font-family='Helvetica'>Protest events with party involvement, by orientation<\/text>\n  <\/g>\n <\/g>\n<\/svg>","js":null,"uid":"svg_159bd14a7cb9acd2","ratio":1.818181818181818,"settings":{"tooltip":{"css":".tooltip_SVGID_ { background-color:white;padding:4px;border-radius:3px; ; position:absolute;pointer-events:none;z-index:999;}","placement":"doc","opacity":0.9,"offx":10,"offy":10,"use_cursor_pos":true,"use_fill":false,"use_stroke":false,"delay_over":200,"delay_out":500},"hover":{"css":".hover_data_SVGID_ { stroke:black;stroke-width:1.5px; }","reactive":true,"nearest_distance":null},"hover_inv":{"css":".hover_inv_SVGID_ { opacity:0.3; }"},"hover_key":{"css":".hover_key_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_key_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_key_SVGID_ { fill:orange;stroke:black; }\nline.hover_key_SVGID_, polyline.hover_key_SVGID_ { fill:none;stroke:orange; }\nrect.hover_key_SVGID_, polygon.hover_key_SVGID_, path.hover_key_SVGID_ { fill:orange;stroke:none; }\nimage.hover_key_SVGID_ { stroke:orange; }","reactive":true},"hover_theme":{"css":".hover_theme_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_theme_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_theme_SVGID_ { fill:orange;stroke:black; }\nline.hover_theme_SVGID_, polyline.hover_theme_SVGID_ { fill:none;stroke:orange; }\nrect.hover_theme_SVGID_, polygon.hover_theme_SVGID_, path.hover_theme_SVGID_ { fill:orange;stroke:none; }\nimage.hover_theme_SVGID_ { stroke:orange; }","reactive":true},"select":{"css":".select_data_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_data_SVGID_ { stroke:none;fill:red; }\ncircle.select_data_SVGID_ { fill:red;stroke:black; }\nline.select_data_SVGID_, polyline.select_data_SVGID_ { fill:none;stroke:red; }\nrect.select_data_SVGID_, polygon.select_data_SVGID_, path.select_data_SVGID_ { fill:red;stroke:none; }\nimage.select_data_SVGID_ { stroke:red; }","type":"multiple","only_shiny":true,"selected":[]},"select_inv":{"css":""},"select_key":{"css":".select_key_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_key_SVGID_ { stroke:none;fill:red; }\ncircle.select_key_SVGID_ { fill:red;stroke:black; }\nline.select_key_SVGID_, polyline.select_key_SVGID_ { fill:none;stroke:red; }\nrect.select_key_SVGID_, polygon.select_key_SVGID_, path.select_key_SVGID_ { fill:red;stroke:none; }\nimage.select_key_SVGID_ { stroke:red; }","type":"single","only_shiny":true,"selected":[]},"select_theme":{"css":".select_theme_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_theme_SVGID_ { stroke:none;fill:red; }\ncircle.select_theme_SVGID_ { fill:red;stroke:black; }\nline.select_theme_SVGID_, polyline.select_theme_SVGID_ { fill:none;stroke:red; }\nrect.select_theme_SVGID_, polygon.select_theme_SVGID_, path.select_theme_SVGID_ { fill:red;stroke:none; }\nimage.select_theme_SVGID_ { stroke:red; }","type":"single","only_shiny":true,"selected":[]},"zoom":{"min":1,"max":1,"duration":300,"default_on":false},"toolbar":{"position":"topright","pngname":"diagram","tooltips":null,"fixed":false,"hidden":[],"delay_over":200,"delay_out":500},"sizing":{"rescale":true,"width":1}}},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 </div>
@@ -28600,8 +28614,8 @@ head.appendChild(link);
 <div id="tabset-1-3">
 <div class="cell">
 <div class="cell-output-display">
-<div class="reactable html-widget html-fill-item" id="htmlwidget-c83329d52b58f3316752" style="width:auto;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-c83329d52b58f3316752">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"year":[2000,2000,2000,2001,2001,2001,2002,2002,2002,2003,2003,2003,2004,2004,2004,2005,2005,2005,2006,2006,2006,2007,2007,2007,2008,2008,2008,2009,2009,2009,2010,2010,2010,2011,2011,2011,2012,2012,2012,2013,2013,2013,2014,2014,2014,2015,2015,2015],"actor":["Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party"],"n":[93,102,24,68,69,9,95,53,25,86,40,21,38,31,12,49,52,8,45,81,14,64,67,32,50,72,10,47,63,12,50,27,17,51,54,13,59,48,11,51,72,8,38,50,7,57,59,13]},"columns":[{"id":"year","name":"year","type":"numeric","minWidth":20,"align":"left","headerStyle":{"background":"#fabf68","fontWeight":"bold"}},{"id":"actor","name":"actor","type":"character","minWidth":20,"align":"left","headerStyle":{"background":"#fabf68","fontWeight":"bold"}},{"id":"n","name":"n","type":"numeric","minWidth":20,"align":"left","headerStyle":{"background":"#fabf68","fontWeight":"bold"}}],"defaultPageSize":5,"style":{"fontSize":"25px"},"dataKey":"5c41cca798351ef26c2c2297423dfc30"},"children":[]},"class":"reactR_markup"},"evals":[],"jsHooks":[]}</script>
+<div class="reactable html-widget html-fill-item" id="htmlwidget-0ec516827d9abb0ce1f1" style="width:auto;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-0ec516827d9abb0ce1f1">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"year":[2000,2000,2000,2001,2001,2001,2002,2002,2002,2003,2003,2003,2004,2004,2004,2005,2005,2005,2006,2006,2006,2007,2007,2007,2008,2008,2008,2009,2009,2009,2010,2010,2010,2011,2011,2011,2012,2012,2012,2013,2013,2013,2014,2014,2014,2015,2015,2015],"actor":["Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party","Left party","Right party","Unknown/unclear party"],"n":[93,102,24,68,69,9,95,53,25,86,40,21,38,31,12,49,52,8,45,81,14,64,67,32,50,72,10,47,63,12,50,27,17,51,54,13,59,48,11,51,72,8,38,50,7,57,59,13]},"columns":[{"id":"year","name":"year","type":"numeric","minWidth":20,"align":"left","headerStyle":{"background":"#fabf68","fontWeight":"bold"}},{"id":"actor","name":"actor","type":"character","minWidth":20,"align":"left","headerStyle":{"background":"#fabf68","fontWeight":"bold"}},{"id":"n","name":"n","type":"numeric","minWidth":20,"align":"left","headerStyle":{"background":"#fabf68","fontWeight":"bold"}}],"defaultPageSize":5,"style":{"fontSize":"25px"},"dataKey":"5c41cca798351ef26c2c2297423dfc30"},"children":[]},"class":"reactR_markup"},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 <div style="margin-top: -15px;">

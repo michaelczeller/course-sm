@@ -744,7 +744,15 @@ kable(table_data, "html", escape = FALSE,
 ## Risks of coalition formation
 
 - where there is *disparity*/*imbalance*...
-    + **resource-rich** organisations may try to control **resource-poor** partner organisations
+    + **resource-rich** groups may [control]{style="color:cadetblue;"} **resource-poor** partners
+- where organisations have different ideologies/[frames]{style="color:darkred;"}...
+    + weakening [focus]{style="color:cadetblue;"} of [campaigns]{style="color:darkred;"} 
+    + possibility of tainting [reputation]{style="color:cadetblue;"} through coalitions
+- where one or multiple organisations have limited resources... 
+    + human, material [resources diverted to coordinate]{style="color:cadetblue;"} with others 
+- coalitional decisions can change organisations internally... 
+    + senses of [collective identity]{style="color:darkred;"} may shift 
+    + may cause [factionalisation]{style="color:darkred;"} within a movement organisation 
 
 <!-- ## longevity and success -->
 
