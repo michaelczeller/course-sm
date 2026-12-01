@@ -237,7 +237,15 @@ xaringanExtra::embed_xaringan(
 # }
 ```
 
+::: {.callout-important collapse="true"}
+## Class 9 Lecture video 
 
+{{< video sm_class9_lecture.mp4 >}}
+
+:::
+
+<!-- <video src="sm_class9_lecture.mp4" width="81%"  -->
+<!-- controls controlslist="nodownload"></video> -->
 
 # Class 10 
 
