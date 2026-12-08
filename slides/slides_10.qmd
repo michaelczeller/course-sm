@@ -28,6 +28,8 @@ bibliography: ../../../library.bib
 <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
 ```
 
+- [if you plan to take the Klausur, register now]{style="color:yellow; font-size:50px;"}
+
 ## Presentation groups
 
 <!-- ::: panel-tabset -->
@@ -932,13 +934,13 @@ movement-countermovement conflict can continue over **very long periods** as sid
 
 \begin{tikzpicture}[node distance=3cm]
 
-\tikzstyle{BOX} = [rectangle, rounded corners, minimum width=2cm, minimum height=0.5cm,text centered, text width=2cm, draw=black, fill=red!30]
+\tikzstyle{BOX} = [rectangle, rounded corners, minimum width=3cm, minimum height=0.5cm,text centered, text width=3cm, draw=black, fill=red!30]
 \tikzstyle{RECT} = [rectangle, minimum width=1cm, minimum height=0.5cm, text centered, text width=3cm, draw=black, fill=orange!30]
 \tikzstyle{arrow} = [thick,->,>=stealth]
 
 \node (STATE) [RECT] {STATE \linebreak AUTHORITIE\textcolor{red}{\textbf{S}}};
-\node (move) [BOX, below of=STATE, xshift=-3cm, yshift=1.5cm] {movement};
-\node (cmove) [BOX, below of=STATE, xshift=3cm, yshift=1.5cm] {countermovement};
+\node (move) [BOX, below of=STATE, xshift=-3.5cm, yshift=1.5cm] {movement};
+\node (cmove) [BOX, below of=STATE, xshift=3.5cm, yshift=1.5cm] {countermovement};
 \node [below of=STATE, yshift=1.75cm] {`opposing movements'};
 
 \draw[line width=0.5mm, <->] (STATE) to (move);
@@ -958,13 +960,13 @@ movement-countermovement conflict can continue over **very long periods** as sid
 
 \begin{tikzpicture}[node distance=3cm]
 
-\tikzstyle{BOX} = [rectangle, rounded corners, minimum width=2cm, minimum height=0.5cm,text centered, text width=2cm, draw=black, fill=red!30]
+\tikzstyle{BOX} = [rectangle, rounded corners, minimum width=3cm, minimum height=0.5cm,text centered, text width=3cm, draw=black, fill=red!30]
 \tikzstyle{RECT} = [rectangle, minimum width=1cm, minimum height=0.5cm, text centered, text width=3cm, draw=black, fill=orange!30]
 \tikzstyle{arrow} = [thick,->,>=stealth]
 
 \node (STATE) [RECT] {STATE \linebreak AUTHORITIE\textcolor{red}{\textbf{S}}};
-\node (move) [BOX, below of=STATE, xshift=-3cm, yshift=1.5cm] {movement};
-\node (cmove) [BOX, below of=STATE, xshift=3cm, yshift=1.5cm] {countermovement};
+\node (move) [BOX, below of=STATE, xshift=-3.5cm, yshift=1.5cm] {movement};
+\node (cmove) [BOX, below of=STATE, xshift=3.5cm, yshift=1.5cm] {countermovement};
 \node [below of=STATE, yshift=1.75cm] {`opposing movements'};
 
 \draw[line width=0.5mm, <->] (STATE) to (move);
@@ -1002,18 +1004,18 @@ One thesis has it that: **[countermovements]{style="color:darkred;"} are inheren
         * (a) What’s the problem? (b) Who’s to blame? (c) How should it change? (d) Why should we care?
         * [**refresher**: how are these **[frames]{style="color:darkred;"}** labelled?]{style="color:indigo;"}
 
-## next meeting
+<!-- ## next meeting -->
 
-- social movements online
-- in the meantime... 
-
-
-::: {style="text-align: center;"}
-**[_Io Saturnalia!_ and happy holidays]{style="color:forestgreen; font-size:120px;"}** 
-:::
+<!-- - social movements online -->
+<!-- - in the meantime...  -->
 
 
-# Any questions, concerns, feedback for this class? {background-color="#2c844c"}
+<!-- ::: {style="text-align: center;"} -->
+<!-- **[_Io Saturnalia!_ and happy holidays]{style="color:forestgreen; font-size:120px;"}**  -->
+<!-- ::: -->
+
+
+# Any feedback for this class? {background-color="#2c844c"}
 
 Anonymous feedback here: <https://forms.gle/AjHt6fcnwZxkSg4X8>
 
